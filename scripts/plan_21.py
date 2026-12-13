@@ -79,6 +79,16 @@ NEW_RESOURCES = {
         "why": "Anthropic's Applied AI team builds a real customer prompt from scratch: task context, tone, background data, examples, step-by-step instructions and output format. The same method works for the Gemini calls in your projects.",
         "after_this_you_can": "Structure a production prompt in the order Anthropic's team uses, and improve it step by step against real outputs.",
     },
+    "N08": {
+        "url": "https://www.youtube.com/playlist?list=PLnN7eISTnBee1Q3z7OgzSHvHhuux67DbX",
+        "title": "Mastering AI Prompting, Ep 01–06 (a video walkthrough of Anthropic's Interactive Prompt Engineering Tutorial)",
+        "channel": "Test Automation TV",
+        "type": "video",
+        "duration": "6 episodes, 57 min (14 + 9 + 6 + 10 + 11 + 7 min)",
+        "plan_minutes": 57,
+        "why": "Anthropic's interactive tutorial, taught on video chapter by chapter: Ep 01 setup and basic prompts, Ep 02 being clear and direct, Ep 03 roles, Ep 04 separating data from instructions with prompt templates, Ep 05 output formatting, Ep 06 step-by-step thinking. Episodes 04 and 05 are exactly what your RFQ extraction prompt needs. The examples are QA-flavoured; the techniques are the same.",
+        "after_this_you_can": "Write prompts with a clear role, XML-tagged data kept apart from instructions, a fixed output format and step-by-step reasoning.",
+    },
 }
 
 # Sharper "why" lines where the 45-day text pointed at the old project.
@@ -183,7 +193,7 @@ DAYS = [
          post="The customer problem: RFQs retyped by hand. Show the inbox → Notion flow."),
     dict(day=5, type="full", goal="LLM APIs: prompts, structured output, fallback, cost",
          topics=["Gemini API", "Prompt engineering (Anthropic's method)", "Structured output with Pydantic", "Groq fallback", "Token cost per call"],
-         resources=["R029", "N07", "R036", "R037", "R038"],
+         resources=["R029", "N07", "N08", "R037", "R038"],
          exercism="meltdown-mitigation",
          ship=dict(id="F02", title="Extract RFQ line items as structured data", release="v0.1.0",
                    ticket=dict(frm=CUSTOMER, context="Pull out what the customer actually wants: part, quantity, due date. Our team wastes hours on this.")),

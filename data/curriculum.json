@@ -661,11 +661,11 @@
     "Work the ticket like a job: one-paragraph plan, a branch, a PR that says what changed and how you tested it, a Claude Code review of the diff, then merge"
    ],
    "times": {
-    "learn_minutes": 195,
-    "build_minutes": 285,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
-    "learn_exact_label": "3h 8m",
-    "build_label": "BUILD - 4h 45m",
+    "learn_minutes": 165,
+    "build_minutes": 315,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
+    "learn_exact_label": "2h 35m",
+    "build_label": "BUILD - 5h 15m",
     "total_label": "13h 45m"
    },
    "schedule": [
@@ -686,11 +686,11 @@
      "Lunch + walk (away from the screen)"
     ],
     [
-     "14:00-14:45",
-     "LEARN (45 min): finish today's resources"
+     "14:00-14:15",
+     "LEARN (15 min): finish today's resources"
     ],
     [
-     "14:45-17:30",
+     "14:15-17:30",
      "BUILD"
     ],
     [
