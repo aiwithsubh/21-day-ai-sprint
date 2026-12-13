@@ -9,7 +9,7 @@ import math
 from datetime import date, timedelta
 from pathlib import Path
 
-from plan_21 import (AFTER_OVERRIDES, BREADTH, DAYS, FEATURES, NEW_RESOURCES, START_DATE,
+from plan_21 import (AFTER_OVERRIDES, BREADTH, READINESS, DAYS, FEATURES, NEW_RESOURCES, START_DATE,
                      WHY_OVERRIDES)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,7 +76,7 @@ def full_day_schedule(learn, d, breadth):
     rows.append(["21:45-23:00", "SHIP: commit, push, PR, learning log, draft tomorrow's post"])
     rows.append(["23:00-00:30", "DEPTH: rebuild today's core function without AI, record the 'Explain it' answers as a voice note, 15-min customer explanation drill"])
     rows.append(["00:30-01:15", "PREVIEW: skim tomorrow's first resource so the morning starts warm"])
-    rows.append(["01:15-02:00", f"BREADTH: {breadth}; add 5 interview Q&As to qa-bank.md"])
+    rows.append(["01:15-02:00", f"BREADTH: {breadth}; answer that topic's 5 questions in docs/qa-bank.md"])
     rows.append(["02:00", "Sleep"])
     return rows
 
@@ -125,7 +125,7 @@ def build():
             build_label = f"BUILD - {fmt(build_min)}"
         elif d["type"] == "sunday":
             breadth, build_min = None, 6 * 60
-            schedule = sunday_schedule(d)
+            schedule = d.get("schedule") or sunday_schedule(d)
             total = 3 * 60 + 3 * 60 + 60 + 120
             build_label = "REVIEW + SUNDAY TASK - 6h"
         else:  # light
@@ -193,7 +193,7 @@ def build():
     }
 
     curriculum = dict(start_date=START_DATE, end_date=str(start + timedelta(days=len(DAYS) - 1)),
-                      schedules=schedules, weeks=weeks, breadth=BREADTH, days=days)
+                      schedules=schedules, weeks=weeks, breadth=BREADTH, readiness=READINESS, days=days)
 
     features = []
     for d in days:

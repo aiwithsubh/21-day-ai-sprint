@@ -15,7 +15,7 @@
   <div class="wrap topbar-inner">
     <a href="#top" class="brand">21&#8209;Day&nbsp;Sprint</a>
     <nav class="toplinks" aria-label="Sections">
-      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
+      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#readiness">Readiness</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
     </nav>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
   </div>
@@ -95,6 +95,19 @@
         <summary>Daily schedule templates (full day, Sunday, light day). Each day's exact times are inside that day</summary>
         <div class="sched-grid" id="schedules"></div>
       </details>
+    </div>
+  </section>
+
+  <!-- 4b. READINESS TEST -->
+  <section id="readiness" class="wrap section">
+    <p class="eyebrow">How I'll know it worked</p>
+    <h2>The readiness test (Day 21, Sun 3 Jan)</h2>
+    <p class="muted">Following the plan isn't proof of anything; passing this is. Four tests, no AI, no notes, timer on. Pass all four and I'm interview-ready for junior FDE and AI engineer roles; any test I fail becomes the next two weeks' focus. Two smaller checkpoints come first: <strong>Day 7</strong> (rebuild the cleaning code from an empty file in 45 minutes, 10 of 15 random questions) and <strong>Day 14</strong> (a FastAPI endpoint that calls the LLM and returns validated JSON in 90 minutes, 14 of 20 questions). The random questions come from a <a href="https://github.com/aiwithsubh/21-day-ai-sprint/blob/main/docs/qa-bank.md" target="_blank" rel="noopener">public Q&amp;A bank</a> that grows by 5 answers every night.</p>
+    <div class="table-scroll">
+      <table class="gap">
+        <thead><tr><th>Test</th><th>Time</th><th>Task</th><th>Pass when</th></tr></thead>
+        <tbody id="readinessRows"></tbody>
+      </table>
     </div>
   </section>
 

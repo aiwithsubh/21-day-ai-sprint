@@ -53,7 +53,7 @@
    ],
    [
     "01:15-02:00",
-    "BREADTH: one breadth topic; add 5 interview Q&As to qa-bank.md"
+    "BREADTH: one breadth topic; answer that topic's 5 questions in docs/qa-bank.md"
    ],
    [
     "02:00",
@@ -150,6 +150,32 @@
   "GPUs and inference: why latency and cost differ between models",
   "Voice agents: the speech-to-text → LLM → text-to-speech pipeline",
   "Big-O and the common data structures, at a talking level"
+ ],
+ "readiness": [
+  {
+   "name": "1. Blank-folder build",
+   "time": "3 hours, no AI",
+   "task": "From an empty folder: a FastAPI endpoint that takes an RFQ email, calls an LLM for structured line items, saves them to Postgres, with one passing test.",
+   "passing": "It runs, the test passes, and you typed all of it yourself (official docs allowed, no AI, no copying from your repo)."
+  },
+  {
+   "name": "2. Project walkthrough",
+   "time": "30 minutes",
+   "task": "Record a 10-minute walkthrough of the RFQ agent, then answer 5 random 'why did you do it that way?' questions.",
+   "passing": "No part you can't explain; every design choice has a reason and a trade-off; you name one thing you'd change."
+  },
+  {
+   "name": "3. Random questions",
+   "time": "45 minutes",
+   "task": "`python3 scripts/quiz.py 30`: 30 random questions from your Q&A bank, answered out loud without notes.",
+   "passing": "24 of 30 (80%) correct and clear enough that a non-expert would follow."
+  },
+  {
+   "name": "4. Customer call",
+   "time": "90 minutes",
+   "task": "Discovery call with a new customer, an incident, and a scope-change request, all roleplayed, then a written recap.",
+   "passing": "You asked before proposing, agreed measurable success criteria, owned the incident without blame, offered options with trade-offs, and the recap went out the same day."
+  }
  ],
  "days": [
   {
@@ -250,7 +276,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: How LLMs work: tokens, context windows, temperature; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: How LLMs work: tokens, context windows, temperature; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -360,7 +386,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Prompting vs RAG vs fine-tuning: when to use each; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Prompting vs RAG vs fine-tuning: when to use each; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -472,7 +498,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Choosing a model: price, speed, quality, open vs closed; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Choosing a model: price, speed, quality, open vs closed; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -584,7 +610,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Embedding models and how vector databases compare; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Embedding models and how vector databases compare; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -697,7 +723,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Authentication: API keys, OAuth, JWT; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Authentication: API keys, OAuth, JWT; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -806,7 +832,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: REST vs GraphQL vs gRPC; webhooks vs polling; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: REST vs GraphQL vs gRPC; webhooks vs polling; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -825,8 +851,8 @@
     "Demo storytelling",
     "Discovery call"
    ],
-   "build": "REVIEW (10:00–13:00): re-run every piece from Days 1–6 and fix anything you can't explain; then a 30-minute mock where Claude asks 15 random questions from qa-bank.md (no notes). SUNDAY TASK (14:00–17:00): tag v0.1.0 with release notes; record a 3-minute demo (problem → what it does → proof); write a 1-page pilot brief for the customer (problem, success criteria, scope, risks). ROLEPLAY 1 (30 min): a discovery call with Claude playing Corvane's sales-ops lead: ask before you propose, agree success criteria, recap in writing.",
-   "deliverable": "v0.1.0 tagged; 3-minute demo video; pilot brief; discovery-call recap email",
+   "build": "REVIEW (10:00–13:00): re-run every piece from Days 1–6 and fix anything you can't explain. CHECKPOINT 1 (no AI, timer on): rebuild clean_phone() and the CSV clean loop from an empty file in 45 minutes, then `python3 scripts/quiz.py 15` (pass = 10 of 15). SUNDAY TASK (14:00–17:00): tag v0.1.0 with release notes; record a 3-minute demo (problem → what it does → proof); write a 1-page pilot brief for the customer (problem, success criteria, scope, risks). ROLEPLAY 1 (30 min): a discovery call with Claude playing Corvane's sales-ops lead: ask before you propose, agree success criteria, recap in writing.",
+   "deliverable": "v0.1.0 tagged; 3-minute demo video; pilot brief; discovery-call recap email; checkpoint 1 result in the log",
    "job_hunt": "Weekly recap: v0.1.0, the demo video and 3 things you learned.",
    "breadth": null,
    "ship": null,
@@ -988,7 +1014,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: SQL vs NoSQL, indexes, transactions; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: SQL vs NoSQL, indexes, transactions; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1101,7 +1127,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Caching, queues and background jobs; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Caching, queues and background jobs; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1210,7 +1236,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Scaling: load balancers, horizontal vs vertical, statelessness; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Scaling: load balancers, horizontal vs vertical, statelessness; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1320,7 +1346,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Observability: logs, metrics and traces; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Observability: logs, metrics and traces; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1493,7 +1519,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: CI/CD and deploys: blue-green, canary, rollback; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: CI/CD and deploys: blue-green, canary, rollback; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1512,8 +1538,8 @@
     "Demo with numbers",
     "Handling objections"
    ],
-   "build": "REVIEW (10:00–13:00): re-run everything from Days 8–13; 30-minute random-question mock from qa-bank.md. SUNDAY TASK (14:00–17:00): tag v0.2.0; record demo v1 (live URL, eval numbers, the attack test); follow up on outreach replies. ROLEPLAY 2 (30 min): demo to Corvane's VP Sales with objections ('Is it secure?', 'What does it cost per quote?', 'What if it's wrong?'). Answer with your numbers.",
-   "deliverable": "v0.2.0 tagged; demo v1 video; objections roleplay recap",
+   "build": "REVIEW (10:00–13:00): re-run everything from Days 8–13. CHECKPOINT 2 (no AI, timer on): from an empty folder, a FastAPI POST endpoint that calls Gemini and returns validated JSON, in 90 minutes; then `python3 scripts/quiz.py 20` (pass = 14 of 20). SUNDAY TASK (14:00–17:00): tag v0.2.0; record demo v1 (live URL, eval numbers, the attack test); follow up on outreach replies. ROLEPLAY 2 (30 min): demo to Corvane's VP Sales with objections ('Is it secure?', 'What does it cost per quote?', 'What if it's wrong?'). Answer with your numbers.",
+   "deliverable": "v0.2.0 tagged; demo v1 video; objections roleplay recap; checkpoint 2 result in the log",
    "job_hunt": "Week 2 recap: live, tested, evaluated, attacked. Demo v1.",
    "breadth": null,
    "ship": null,
@@ -1673,7 +1699,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Kubernetes: what it is and when a company needs it; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Kubernetes: what it is and when a company needs it; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1785,7 +1811,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: GPUs and inference: why latency and cost differ between models; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: GPUs and inference: why latency and cost differ between models; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -1898,7 +1924,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Voice agents: the speech-to-text → LLM → text-to-speech pipeline; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Voice agents: the speech-to-text → LLM → text-to-speech pipeline; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -2130,7 +2156,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Big-O and the common data structures, at a talking level; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Big-O and the common data structures, at a talking level; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",
@@ -2143,22 +2169,23 @@
    "date_label": "Sun 3 Jan",
    "week": 3,
    "type": "sunday",
-   "goal": "Sunday: review, incident and scope-change roleplay, mock interview",
+   "goal": "Readiness test day: the 4-part test, then the incident and scope-change roleplay",
    "topics": [
-    "Review the sprint",
+    "Readiness test",
     "Incident handling",
     "Scope changes",
     "Mock interview"
    ],
-   "build": "REVIEW (10:00–13:00): re-run everything; a 45-minute mock interview where Claude asks 20 random questions (your Q&A bank + breadth topics + 'walk me through your project'), no notes; rewrite every weak answer. SUNDAY TASK (14:00–17:00): ROLEPLAY 3: an incident ('your bot logged a customer's phone number') with a written postmortem, then a scope-change request ('can it also do purchase orders by Friday?') answered with options and trade-offs. Follow up on outreach.",
-   "deliverable": "Postmortem; scope-change reply; rewritten Q&A answers",
-   "job_hunt": "Week 3 recap: hybrid search, multi-agent, the console.",
+   "build": "READINESS TEST (see the Readiness test section; no AI, no notes, timer on). TEST 1 (10:00–13:00): from an empty folder, build a FastAPI endpoint that takes an RFQ email, calls the LLM for structured line items, saves them to Postgres, and has one passing test. TEST 2 (14:00–14:30): record a 10-minute walkthrough of the RFQ agent, then answer 5 random 'why did you do it that way?' questions from the bank. TEST 3 (14:30–15:15): `python3 scripts/quiz.py 30`: answer 30 random bank questions out loud and mark each pass or fail honestly. TEST 4 (15:30–17:00): ROLEPLAY 3 as the test: a 30-minute discovery call with a new customer (Claude plays them), then an incident ('your bot logged a customer's phone number') with a written postmortem, then a scope-change request ('can it also do purchase orders by Friday?') answered with options and trade-offs; send the written recap. Write results.md: pass/fail per test, and what you'll fix first.",
+   "deliverable": "results.md with a pass/fail for all 4 tests and a fix list; postmortem; scope-change reply; discovery-call recap",
+   "job_hunt": "Week 3 recap and an honest readiness score: which of the 4 tests you passed, and what you're fixing.",
    "breadth": null,
    "ship": null,
    "release": null,
    "exercism": null,
    "explain": [
-    "Walk through your postmortem: impact, root cause, fix, prevention."
+    "Walk through your postmortem: impact, root cause, fix, prevention.",
+    "Which test did you fail, and what's your plan to fix it in the next 2 weeks?"
    ],
    "company": [
     "Written standup in learning-log (yesterday · today · blockers)",
@@ -2179,15 +2206,27 @@
     ],
     [
      "10:00-13:00",
-     "REVIEW: re-run the week's work, fix what you can't explain, random-question mock (30-45 min, no notes)"
+     "TEST 1: blank-folder build (FastAPI + LLM + Postgres + one test), no AI"
     ],
     [
      "13:00-14:00",
      "Lunch"
     ],
     [
-     "14:00-17:00",
-     "SUNDAY TASK: roleplay + postmortem + mock interview"
+     "14:00-14:30",
+     "TEST 2: 10-minute recorded walkthrough + 5 'why' questions"
+    ],
+    [
+     "14:30-15:15",
+     "TEST 3: 30 random Q&As out loud (scripts/quiz.py 30)"
+    ],
+    [
+     "15:15-15:30",
+     "Break"
+    ],
+    [
+     "15:30-17:00",
+     "TEST 4: discovery call + incident + scope change roleplay, written recap"
     ],
     [
      "17:00-18:00",
@@ -2195,15 +2234,15 @@
     ],
     [
      "18:00-19:00",
-     "WEEKLY RECAP POST + reply to outreach"
+     "WEEKLY RECAP POST (share the test results honestly) + reply to outreach"
     ],
     [
      "19:00-21:00",
-     "PLAN NEXT WEEK: read next week's days, set up accounts and data you'll need, then stop"
+     "Write results.md and the fix list; prepare tomorrow's launch, then stop"
     ],
     [
      "21:00",
-     "Done for the day: Sunday is lighter"
+     "Done for the day"
     ]
    ]
   },
@@ -2219,7 +2258,7 @@
     "Least-privilege IAM",
     "Case study"
    ],
-   "build": "F13: package eval.py as a Lambda container image, run it nightly with EventBridge Scheduler, write each report to S3, give the function a least-privilege IAM role (read its secret, write one bucket), and keep the $1 budget alert. EVENING: tag v1.0.0; write the case study (problem, approach, numbers, what you'd do with real data); record the final 3-minute demo; post the recap with repo, live URL and video. Done when: tomorrow morning's report is in S3.",
+   "build": "F13: package eval.py as a Lambda container image, run it nightly with EventBridge Scheduler, write each report to S3, give the function a least-privilege IAM role (read its secret, write one bucket), and keep the $1 budget alert. EVENING: tag v1.0.0; write the case study (problem, approach, numbers, what you'd do with real data); record the final 3-minute demo; post the recap with repo, live URL and video; re-take any readiness test you failed yesterday if there's time. Done when: tomorrow morning's report is in S3.",
    "deliverable": "Nightly eval in S3; v1.0.0 tagged; case study; final demo; learning-log/day-22.md",
    "job_hunt": "Launch: v1.0.0, the case study and the final demo.",
    "breadth": "Review: re-answer your 10 weakest Q&As",
@@ -2314,7 +2353,7 @@
     ],
     [
      "01:15-02:00",
-     "BREADTH: Review: re-answer your 10 weakest Q&As; add 5 interview Q&As to qa-bank.md"
+     "BREADTH: Review: re-answer your 10 weakest Q&As; answer that topic's 5 questions in docs/qa-bank.md"
     ],
     [
      "02:00",

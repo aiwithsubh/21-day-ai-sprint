@@ -201,6 +201,12 @@ function renderCurriculum(curriculum, resources) {
   ).join("");
   document.getElementById("schedules").innerHTML = schedHtml;
 
+  // Readiness test
+  if (curriculum.readiness) {
+    document.getElementById("readinessRows").innerHTML = curriculum.readiness.map((r) =>
+      `<tr><td><b>${escapeHtml(r.name)}</b></td><td>${escapeHtml(r.time)}</td><td>${escapeHtml(r.task)}</td><td>${escapeHtml(r.passing)}</td></tr>`).join("");
+  }
+
   if (resources[0]) document.getElementById("verifiedOn").textContent = resources[0].verified_on;
 }
 
