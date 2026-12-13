@@ -1,0 +1,13 @@
+From: purchase@nexgrid.example
+Subject: RFQ: solar mounting kit
+
+Hello,
+
+For 40 solar mounting structures we need per structure:
+- 8 x M10x30 hex bolts, A2
+- 8 x M10 nuts A2
+- 16 x M10 washers
+Please quote for all 40 structures.
+
+Thanks,
+Farhan, NexGrid Solar
