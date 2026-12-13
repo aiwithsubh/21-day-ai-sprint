@@ -1,14 +1,14 @@
-From: purchase@shreeramfab.example
+From: purchasing@northfieldfab.example
 Subject: RFQ - SS bolts
 
 Hi team,
 
-Please quote for the following, delivery to our Pune plant by 15 Jan:
+Please quote for the following, delivered to our Rotterdam plant by 15 Jan:
 
-1. HB-M8x30-A2 - 2000 nos
-2. HN-M8-A2 - 2000 nos
-3. FW-M8-A2 - 2000 nos
+1. HB-M8x30-A2 - 2000 pcs
+2. HN-M8-A2 - 2000 pcs
+3. FW-M8-A2 - 2000 pcs
 
 Regards,
-Priya Kulkarni
-Shree Ram Fabricators
+Sanne de Vries
+Northfield Fabrication B.V.

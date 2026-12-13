@@ -180,7 +180,7 @@
    "release": null,
    "exercism": null,
    "explain": [
-    "What does clean_phone('+91 98450-12345 ') return, step by step?",
+    "What does clean_phone(' +44 (0)20 7946-0958 ') return, step by step?",
     "Why does each function return a value instead of printing it?"
    ],
    "company": [
@@ -269,7 +269,7 @@
     "Exceptions",
     "Reading and writing CSV files"
    ],
-   "build": "MIGRATION HELPER v0.2: create data/legacy_customers.csv (50 rows, deliberately messy: blank cells, duplicate emails, phones in 4 formats, a broken row). Read it with csv.DictReader, clean every row inside try/except so one bad row never stops the run, then write clean.csv and errors.csv (row number + reason). Done when: one command turns the messy file into both outputs and the counts add up to 50.",
+   "build": "MIGRATION HELPER v0.2: create data/legacy_customers.csv (50 rows, deliberately messy: blank cells, duplicate emails, phones in many national formats, a broken row). Read it with csv.DictReader, clean every row inside try/except so one bad row never stops the run, then write clean.csv and errors.csv (row number + reason). Done when: one command turns the messy file into both outputs and the counts add up to 50.",
    "deliverable": "clean.csv + errors.csv generated from the messy file; counts add up; learning-log/day-02.md",
    "job_hunt": "Day 2: real messy data. Show a before/after of 3 rows.",
    "breadth": "Prompting vs RAG vs fine-tuning: when to use each",

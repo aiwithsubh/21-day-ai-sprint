@@ -1,4 +1,4 @@
-From: buyer@kaveriboats.example
+From: buyer@solentboatworks.example
 Subject: Quote request - marine fasteners
 
 Hello,
@@ -9,5 +9,5 @@ We are building a boat deck and need marine-grade stainless:
 
 Please confirm the material is 316.
 
-Anita Rao
-Kaveri Boatworks
+Emma Clarke
+Solent Boatworks Ltd, Southampton UK

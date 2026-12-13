@@ -1,51 +1,51 @@
-cust_id,Customer Name,E-mail,Phone No,City,Created
-C0001,nitesh sahota,nitesh.sahota47 @ company.example,978-635-2864,Pune,2006-03-01
-C0002,"Soman, Tarak",tarak.soman77 @ example.in,940-127-0718,Hyderabad,07-Oct-98
-C0003,warinder aggarwal,warinder.aggarwal14@example.in,(+91)9122555943,bangalore ,2023-02-14
-C0004,MAANAV KATA,"maanav.kata65@company,example",09083629057,BLR,25/06/2022
-C0005,niharika sathe,niharika.sathe5@company.example,(+91)9176704044,bangalore ,10/12/1971
-C0006,  Jack Pillay,jack.pillay28@inbox.example,9227042870,Bombay,2012-03-15
-C0007,"Setty, Anmol",anmol.setty49@example.in,997-428-9420,Bengaluru,09-Nov-92
-C0008,  Matthew Grover,matthew.grover51@mail.example, 9396462221  ,Bengaluru,1996-10-06
-C0009,FALAN HORA,falan.hora29@example.in,(+91)9114248567,bangalore ,17/11/1981
-C0010,ekavir das,ekavir.das98@example.in,909-800-6716,BLR,06-Feb-92
-C0011,harita dhingra,harita.dhingra63 @ mail.example,+91 95036 24488,Hyderabad,19-Oct-90
-C0012,siya thaker,siya.thaker79@inbox.example,+91 95844 98831,Bombay,2026-08-28
-C0013,"Chander, Avi",AVI.CHANDER67@COMPANY.EXAMPLE,09111789077,Bangalore,20/01/1979
-C0014,Aarnav Swamy,aarnav.swamy52@company.example,09603496673,Chennai,27-Sep-99
-C0015,Eiravati Chowdhury,eiravati.chowdhury86@inbox.example,(+91)9072759379,Chennai,1979-09-09
-C0016,  Gaurangi Pal,gaurangi.pal92@example.in,09968025346,Madras,22/05/2013
-C0017,om bhatti,om.bhatti48@example.in,+91 94967 12635,Bangalore,1979-11-29
-C0018,nathaniel bansal,NATHANIEL.BANSAL51@COMPANY.EXAMPLE,(+91)9428339462,Pune,29-Jul-24
-C0019,  Niharika Gade,niharika.gade81@inbox.example,9269413305,Bangalore,18-Apr-20
-C0020,Vritti Toor,VRITTI.TOOR40@EXAMPLE.IN,+91 96977 30821,Bombay,1984-01-30
-C0021,NICHOLAS BISWAS,nicholas.biswas71@example.in,9296804366,Hyderabad,1993-03-16
-C0022,Dakshesh Mani,DAKSHESH.MANI78@COMPANY.EXAMPLE, 9911632078  ,,1984-09-10
-C0023,ONI KOTHARI,"oni.kothari66@mail,example",942-544-0112,BLR,1973-12-15
-C0024,  Madhav Dora,madhav.dora14@example.in,902-097-4620,Madras,1997-04-12
-C0025,VARENYA BALA,varenya.bala94 @ inbox.example, 9386153380  ,Madras,30-Oct-90
-C0026,MITESH PILLAY,mitesh.pillay28@mail.example,09057727040,Pune,1994-04-07
-C0027,  Vansha Morar,vansha.morar24@company.example,9052949062,BLR,07-Dec-77
-C0028,  Advaith Raja,advaith.raja86 @ inbox.example,+91 97513 69258,bangalore ,2024-04-30
-C0029,eshana krish,eshana.krish16@example.in,(+91)9031388584,,24-Aug-84
-C0030,"Devi, Nidra",nidra.devi62@inbox.example,(+91)9733426637,Madras,09/08/1977
-C0031,Aryan Sekhon,aryan.sekhon51@mail.example,9597423262,,1974-02-04
-C0032,baghyawati date,baghyawati.date17@company.example,973-738-7005,Chennai,2023-08-27
-C0033,theodore ganesan,theodore.ganesan26@inbox.example,09791415471,Mumbai,25-Jun-81
-C0034,CHAKRADHAR THAMAN,chakradhar.thaman64@company.example, 9241943832  ,Bengaluru,2014-02-04
-C0035,abhiram ram,"abhiram.ram16@mail,example",9503240460,BLR,04-Jul-13
-C0036,"Kaul, Parth",PARTH.KAUL45@COMPANY.EXAMPLE, 9788856052  ,,2009-09-05
-C0037,benjamin konda,benjamin.konda96@mail.example,09937307399,Chennai,23/02/1992
-C0038,Chakrika Thakur,chakrika.thakur20 @ mail.example,09455430723,bangalore ,26/09/2015
-C0039,darpan trivedi,darpan.trivedi69@mail.example,09128161133,BLR,09-Jun-99
-C0040,bishakha vora,BISHAKHA.VORA41@INBOX.EXAMPLE,9133698064,Bengaluru,1980-10-17
-C0041,Eshana Jaggi,eshana.jaggi68@example.in,969-720-1474,Bombay,25-Jul-26
-C0042,"Borra, Hritik",hritik.borra42@example.in,946-401-4917,bangalore ,2005-09-06
-C0043,"Tiwari, Sara",sara.tiwari81@company.example,914-730-5681,Madras,18-Sep-06
-C0044,SAANVI SINHA,saanvi.sinha65@example.in,09074956206,Bengaluru,21/06/1999
-C0045,UMANG BAKSHI,umang.bakshi36@example.in,(+91)9503735863,Bombay,12/10/1972
-C0046,  Nidhi Sane,nidhi.sane49@example.in,+91 95241 03458,Pune,13-Dec-91
-C0047,MAANAV KATA,"MAANAV.KATA65@COMPANY,EXAMPLE",09083629057,BLR,25/06/2022
-C0048,harita dhingra,harita.dhingra63 @ mail.example,+91 95036 24488,Hyderabad,19-Oct-90
-C0049,,,,Pune,31/02/2024
-C0050,Test Test,not-an-email,12345,N/A,yesterday
+cust_id,Customer Name,E-mail,Phone No,City,Country,Created
+C0001,frederick norris,frederick.norris50@inbox.example,1-173-782-8830,Toronto,CA,16.03.2015
+C0002,  Jesse Williams,jesse.williams63@example.org,+61-8-0587-1502,Melbourne,,11.02.1971
+C0003,"Morales, Jessica",jessica.morales9 @ inbox.example, (320)373-1339 ,Chicago,USA,31/10/2001
+C0004,  Bibi van 't Erve,bibi.vanterve45@company.example,057-8657640,The Hague,The Netherlands,12.12.2025
+C0005,COLLIN VAN DER WAL,"collin.vanderwal88@mail,example",(099) 5891225,Rotterdam,,06/24/2017
+C0006,"Dijkman, Jelte",jelte.dijkman65@example.org,+31(0)65 2083629,The Hague,,10/24/1970
+C0007,"Hoffman, John",john.hoffman95@example.org, 267-040-4406 x326 ,Montréal,,1978-04-28
+C0008,"Taylor, Brandon",BRANDON.TAYLOR32@INBOX.EXAMPLE,+1-687-403-5259x6797,Houston,USA,01.08.1970
+C0009,  Stephanie Johnson,stephanie.johnson18@example.org,001-453-396-4622,Houston,U.S.,04-Feb-74
+C0010,"Campbell, David",david.campbell75@example.org,(07)-6739-2226,Sydney,,06/25/1981
+C0011,JULIE BROWN,julie.brown92@mail.example, 6716 9234 ,Melbourne,AU,09.12.1983
+C0012,IVANKA HÜBEL,IVANKA.HBEL19@MAIL.EXAMPLE,08791 89089,Munich,,28/01/2025
+C0013,Chelsea Barrett,chelsea.barrett84@company.example, 028 9018535 ,Birmingham,,07.06.2019
+C0014,lorraine samson,lorraine.samson22@inbox.example,0147778866,Lyon,,11-Sep-85
+C0015,Bridget Sullivan,bridget.sullivan50@example.org,(573)966-5731x07275,Chicago,USA,2008-01-17
+C0016,Janna Romijn,janna.romijn32@example.org, (077) 6496802 ,Rotterdam,,10/21/1987
+C0017,christopher turner,christopher.turner77 @ company.example, (771)626-3559x3410 ,Houston,United States,30-Jul-83
+C0018,JAYDA SCHIFFER,jayda.schiffer46@mail.example,+31(0)267-667942,The Hague,Netherlands,15.07.2025
+C0019,"Soto, Michael",MICHAEL.SOTO61@EXAMPLE.ORG,001-250-418-9069x773,New York,United States,09.12.2020
+C0020,DENNIS CONNER,dennis.conner36@example.org,(380)343-6683x39970,Houston,US,24.06.2007
+C0021,"van der Avoirt, Alicia",alicia.vanderavoirt30@mail.example,(075)-2425440,Den Haag,Holland,12-Aug-08
+C0022,"Alves, Laurent",laurent.alves81@company.example,0489020974,paris,FR,06-Jan-23
+C0023,amanda ortiz,amanda.ortiz92@mail.example, 08.1533.8059 ,Melbourne,AU,11/10/2005
+C0024,shaun taylor,shaun.taylor23 @ mail.example, (0151)4960040 ,Birmingham,,05/18/1982
+C0025,"Jessel, Wibke",wibke.jessel27@company.example,0375052949,Cologne,Germany,2012-08-17
+C0026,ANGELITA REVILLA,angelita.revilla88@inbox.example, +34 874388475 ,Madrid,,15.01.1990
+C0027,"Berry, Michelle","michelle.berry59@company,example",6903 1388,Sydney,Australia,15/06/2026
+C0028,Laetitia Clerc,laetitia.clerc45@company.example,07 83 34 26 63,Lyon,,17.02.1996
+C0029,MACKENZIE WILLIS,mackenzie.willis1@inbox.example, 1-523-262-6009 ,Montréal,CA,10/30/2002
+C0030,MARA VAN RIJTHOVEN,mara.vanrijthoven18 @ example.org,005 2757569,Rotterdam,NL,12.04.2019
+C0031,ALIX BÈGUE,alix.bgue74@example.org,0633139514,Lyon,,25/05/1977
+C0032,Elke Hübel,ELKE.HBEL64@EXAMPLE.ORG, (03832) 77305 ,München,Deutschland,1970-07-10
+C0033,  Juan Francisco Riba,juanfrancisco.riba82@mail.example,+34 811980397,Seville,España,2001-04-03
+C0034,  Pío Clavero,po.clavero8@inbox.example,+34925677893,Madrid,España,01/04/1995
+C0035,KATE POOLE,KATE.POOLE46@COMPANY.EXAMPLE,+44(0)1632960157,Birmingham,,10/17/1978
+C0036,YARA BUD,"yara.bud28@mail,example", (0232)-092238 ,The Hague,Holland,29.01.1993
+C0037,JAMES LYONS,james.lyons57@mail.example,(101) 339-9133 x698,Montreal,CA,16.02.2009
+C0038,"Fontaine, Arnaude",arnaude.fontaine90@company.example, 01 74 69 72 01 ,Lyon,,05/14/2014
+C0039,KEITH WATSON,keith.watson24@example.org,+61764014917,Sydney,,2012-11-28
+C0040,NATHAN PHILLIPS,nathan.phillips52@inbox.example, (029)2018730 ,Birmingham,United Kingdom,06.05.2009
+C0041,THOMAS HAWKINS,thomas.hawkins95@mail.example, (530)474-9562x068 ,Chicago,United States,15/03/1982
+C0042,"Gilles, Nicolas",NICOLAS.GILLES79@EXAMPLE.ORG,03 84 58 63 49,Lyon,France,01.03.1978
+C0043,RAVEN PEARSON,raven.pearson63@example.org,(02)-0345-8626,Sydney,Australia,2022-03-08
+C0044,  Katie Hall,"katie.hall95@inbox,example",703.637.8326,Montréal,Canada,01.01.1992
+C0045,Adam Davis,adam.davis86 @ company.example,617.801.5128x947,NYC,USA,25-Apr-70
+C0046,Robert Conner,robert.conner4@company.example,1-375-452-8553,Toronto,CA,17.03.1970
+C0047,  Bibi van 't Erve,BIBI.VANTERVE45@COMPANY.EXAMPLE,057-8657640,The Hague,The Netherlands,12.12.2025
+C0048,JULIE BROWN,julie.brown92@mail.example, 6716 9234 ,Melbourne,AU,09.12.1983
+C0049,,,,Rotterdam,,31/02/2024
+C0050,Test Test,not-an-email,12345,N/A,N/A,yesterday

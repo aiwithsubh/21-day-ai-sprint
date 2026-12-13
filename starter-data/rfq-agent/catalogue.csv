@@ -1,47 +1,47 @@
-part_number,description,standard,thread,pitch_mm,length_mm,material,unit,unit_price_inr,pack_qty,stock
-HB-M6x20-A2,"Hex head bolt, fully threaded, M6x20 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,20,stainless steel A2 (304),each,9.0,50,120
-HB-M6x20-A4,"Hex head bolt, fully threaded, M6x20 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.0 mm. Marine and chemical-resistant grade.",ISO 4017,M6,1.0,20,stainless steel A4 (316),each,14.4,50,3000
-HB-M6x20-88Z,"Hex head bolt, fully threaded, M6x20 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,20,"steel grade 8.8, zinc plated",each,4.05,50,3000
-HB-M6x30-A2,"Hex head bolt, fully threaded, M6x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,30,stainless steel A2 (304),each,10.12,50,800
-HB-M6x30-A4,"Hex head bolt, fully threaded, M6x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.0 mm. Marine and chemical-resistant grade.",ISO 4017,M6,1.0,30,stainless steel A4 (316),each,16.2,50,6000
-HB-M6x30-88Z,"Hex head bolt, fully threaded, M6x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,30,"steel grade 8.8, zinc plated",each,4.56,50,450
-HB-M8x20-A2,"Hex head bolt, fully threaded, M8x20 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,20,stainless steel A2 (304),each,12.0,50,6000
-HB-M8x20-A4,"Hex head bolt, fully threaded, M8x20 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,20,stainless steel A4 (316),each,19.2,50,120
-HB-M8x20-88Z,"Hex head bolt, fully threaded, M8x20 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,20,"steel grade 8.8, zinc plated",each,5.4,50,450
-HB-M8x30-A2,"Hex head bolt, fully threaded, M8x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,30,stainless steel A2 (304),each,13.5,50,0
-HB-M8x30-A4,"Hex head bolt, fully threaded, M8x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,30,stainless steel A4 (316),each,21.6,50,0
-HB-M8x30-88Z,"Hex head bolt, fully threaded, M8x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,30,"steel grade 8.8, zinc plated",each,6.07,50,1500
-HB-M8x40-A2,"Hex head bolt, fully threaded, M8x40 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,40,stainless steel A2 (304),each,15.0,50,3000
-HB-M8x40-A4,"Hex head bolt, fully threaded, M8x40 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,40,stainless steel A4 (316),each,24.0,50,0
-HB-M8x40-88Z,"Hex head bolt, fully threaded, M8x40 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,40,"steel grade 8.8, zinc plated",each,6.75,50,120
-HB-M10x30-A2,"Hex head bolt, fully threaded, M10x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,30,stainless steel A2 (304),each,16.88,50,450
-HB-M10x30-A4,"Hex head bolt, fully threaded, M10x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.5 mm. Marine and chemical-resistant grade.",ISO 4017,M10,1.5,30,stainless steel A4 (316),each,27.0,50,450
-HB-M10x30-88Z,"Hex head bolt, fully threaded, M10x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,30,"steel grade 8.8, zinc plated",each,7.59,50,0
-HB-M10x50-A2,"Hex head bolt, fully threaded, M10x50 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,50,stainless steel A2 (304),each,20.62,50,3000
-HB-M10x50-A4,"Hex head bolt, fully threaded, M10x50 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.5 mm. Marine and chemical-resistant grade.",ISO 4017,M10,1.5,50,stainless steel A4 (316),each,33.0,50,3000
-HB-M10x50-88Z,"Hex head bolt, fully threaded, M10x50 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,50,"steel grade 8.8, zinc plated",each,9.28,50,6000
-HB-M12x40-A2,"Hex head bolt, fully threaded, M12x40 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,40,stainless steel A2 (304),each,22.5,50,0
-HB-M12x40-A4,"Hex head bolt, fully threaded, M12x40 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.75 mm. Marine and chemical-resistant grade.",ISO 4017,M12,1.75,40,stainless steel A4 (316),each,36.0,50,1500
-HB-M12x40-88Z,"Hex head bolt, fully threaded, M12x40 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,40,"steel grade 8.8, zinc plated",each,10.12,50,6000
-HB-M12x60-A2,"Hex head bolt, fully threaded, M12x60 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,60,stainless steel A2 (304),each,27.0,50,0
-HB-M12x60-A4,"Hex head bolt, fully threaded, M12x60 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.75 mm. Marine and chemical-resistant grade.",ISO 4017,M12,1.75,60,stainless steel A4 (316),each,43.2,50,1500
-HB-M12x60-88Z,"Hex head bolt, fully threaded, M12x60 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,60,"steel grade 8.8, zinc plated",each,12.15,50,0
-HB-M16x50-A2,"Hex head bolt, fully threaded, M16x50 mm, stainless steel A2 (304), ISO 4017, coarse pitch 2.0 mm.",ISO 4017,M16,2.0,50,stainless steel A2 (304),each,33.0,50,120
-HB-M16x50-A4,"Hex head bolt, fully threaded, M16x50 mm, stainless steel A4 (316), ISO 4017, coarse pitch 2.0 mm. Marine and chemical-resistant grade.",ISO 4017,M16,2.0,50,stainless steel A4 (316),each,52.8,50,0
-HB-M16x50-88Z,"Hex head bolt, fully threaded, M16x50 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 2.0 mm.",ISO 4017,M16,2.0,50,"steel grade 8.8, zinc plated",each,14.85,50,0
-SC-M6x20-A2,"Socket head cap screw, M6x20 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.0 mm.",ISO 4762,M6,1.0,20,stainless steel A2 (304),each,12.0,50,0
-SC-M6x20-88Z,"Socket head cap screw, M6x20 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.0 mm.",ISO 4762,M6,1.0,20,"steel grade 8.8, zinc plated",each,5.4,50,6000
-SC-M8x25-A2,"Socket head cap screw, M8x25 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.25 mm.",ISO 4762,M8,1.25,25,stainless steel A2 (304),each,17.0,50,120
-SC-M8x25-88Z,"Socket head cap screw, M8x25 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.25 mm.",ISO 4762,M8,1.25,25,"steel grade 8.8, zinc plated",each,7.65,50,1500
-SC-M10x30-A2,"Socket head cap screw, M10x30 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.5 mm.",ISO 4762,M10,1.5,30,stainless steel A2 (304),each,22.5,50,3000
-SC-M10x30-88Z,"Socket head cap screw, M10x30 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.5 mm.",ISO 4762,M10,1.5,30,"steel grade 8.8, zinc plated",each,10.13,50,6000
-HN-M6-A2,"Hex nut, M6, stainless steel A2 (304), ISO 4032, coarse pitch 1.0 mm.",ISO 4032,M6,1.0,,stainless steel A2 (304),each,2.25,100,120
-HN-M6-88Z,"Hex nut, M6, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.0 mm.",ISO 4032,M6,1.0,,"steel grade 8.8, zinc plated",each,1.01,100,120
-HN-M8-A2,"Hex nut, M8, stainless steel A2 (304), ISO 4032, coarse pitch 1.25 mm.",ISO 4032,M8,1.25,,stainless steel A2 (304),each,3.0,100,0
-HN-M8-88Z,"Hex nut, M8, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.25 mm.",ISO 4032,M8,1.25,,"steel grade 8.8, zinc plated",each,1.35,100,6000
-HN-M10-A2,"Hex nut, M10, stainless steel A2 (304), ISO 4032, coarse pitch 1.5 mm.",ISO 4032,M10,1.5,,stainless steel A2 (304),each,3.75,100,450
-HN-M10-88Z,"Hex nut, M10, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.5 mm.",ISO 4032,M10,1.5,,"steel grade 8.8, zinc plated",each,1.69,100,0
-HN-M12-A2,"Hex nut, M12, stainless steel A2 (304), ISO 4032, coarse pitch 1.75 mm.",ISO 4032,M12,1.75,,stainless steel A2 (304),each,4.5,100,450
-HN-M12-88Z,"Hex nut, M12, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.75 mm.",ISO 4032,M12,1.75,,"steel grade 8.8, zinc plated",each,2.03,100,450
-FW-M8-A2,"Flat washer, M8, stainless steel A2 (304), ISO 7089, coarse pitch 1.25 mm.",ISO 7089,M8,1.25,,stainless steel A2 (304),each,1.2,100,0
-FW-M10-A2,"Flat washer, M10, stainless steel A2 (304), ISO 7089, coarse pitch 1.5 mm.",ISO 7089,M10,1.5,,stainless steel A2 (304),each,1.5,100,0
+part_number,description,standard,thread,pitch_mm,length_mm,material,unit,unit_price_usd,pack_qty,stock
+HB-M6x20-A2,"Hex head bolt, fully threaded, M6x20 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,20,stainless steel A2 (304),each,0.12,50,120
+HB-M6x20-A4,"Hex head bolt, fully threaded, M6x20 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.0 mm. Marine and chemical-resistant grade.",ISO 4017,M6,1.0,20,stainless steel A4 (316),each,0.192,50,3000
+HB-M6x20-88Z,"Hex head bolt, fully threaded, M6x20 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,20,"steel grade 8.8, zinc plated",each,0.054,50,3000
+HB-M6x30-A2,"Hex head bolt, fully threaded, M6x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,30,stainless steel A2 (304),each,0.135,50,800
+HB-M6x30-A4,"Hex head bolt, fully threaded, M6x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.0 mm. Marine and chemical-resistant grade.",ISO 4017,M6,1.0,30,stainless steel A4 (316),each,0.216,50,6000
+HB-M6x30-88Z,"Hex head bolt, fully threaded, M6x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.0 mm.",ISO 4017,M6,1.0,30,"steel grade 8.8, zinc plated",each,0.061,50,450
+HB-M8x20-A2,"Hex head bolt, fully threaded, M8x20 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,20,stainless steel A2 (304),each,0.16,50,6000
+HB-M8x20-A4,"Hex head bolt, fully threaded, M8x20 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,20,stainless steel A4 (316),each,0.256,50,120
+HB-M8x20-88Z,"Hex head bolt, fully threaded, M8x20 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,20,"steel grade 8.8, zinc plated",each,0.072,50,450
+HB-M8x30-A2,"Hex head bolt, fully threaded, M8x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,30,stainless steel A2 (304),each,0.18,50,0
+HB-M8x30-A4,"Hex head bolt, fully threaded, M8x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,30,stainless steel A4 (316),each,0.288,50,0
+HB-M8x30-88Z,"Hex head bolt, fully threaded, M8x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,30,"steel grade 8.8, zinc plated",each,0.081,50,1500
+HB-M8x40-A2,"Hex head bolt, fully threaded, M8x40 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,40,stainless steel A2 (304),each,0.2,50,3000
+HB-M8x40-A4,"Hex head bolt, fully threaded, M8x40 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.25 mm. Marine and chemical-resistant grade.",ISO 4017,M8,1.25,40,stainless steel A4 (316),each,0.32,50,0
+HB-M8x40-88Z,"Hex head bolt, fully threaded, M8x40 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.25 mm.",ISO 4017,M8,1.25,40,"steel grade 8.8, zinc plated",each,0.09,50,120
+HB-M10x30-A2,"Hex head bolt, fully threaded, M10x30 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,30,stainless steel A2 (304),each,0.225,50,450
+HB-M10x30-A4,"Hex head bolt, fully threaded, M10x30 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.5 mm. Marine and chemical-resistant grade.",ISO 4017,M10,1.5,30,stainless steel A4 (316),each,0.36,50,450
+HB-M10x30-88Z,"Hex head bolt, fully threaded, M10x30 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,30,"steel grade 8.8, zinc plated",each,0.101,50,0
+HB-M10x50-A2,"Hex head bolt, fully threaded, M10x50 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,50,stainless steel A2 (304),each,0.275,50,3000
+HB-M10x50-A4,"Hex head bolt, fully threaded, M10x50 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.5 mm. Marine and chemical-resistant grade.",ISO 4017,M10,1.5,50,stainless steel A4 (316),each,0.44,50,3000
+HB-M10x50-88Z,"Hex head bolt, fully threaded, M10x50 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.5 mm.",ISO 4017,M10,1.5,50,"steel grade 8.8, zinc plated",each,0.124,50,6000
+HB-M12x40-A2,"Hex head bolt, fully threaded, M12x40 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,40,stainless steel A2 (304),each,0.3,50,0
+HB-M12x40-A4,"Hex head bolt, fully threaded, M12x40 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.75 mm. Marine and chemical-resistant grade.",ISO 4017,M12,1.75,40,stainless steel A4 (316),each,0.48,50,1500
+HB-M12x40-88Z,"Hex head bolt, fully threaded, M12x40 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,40,"steel grade 8.8, zinc plated",each,0.135,50,6000
+HB-M12x60-A2,"Hex head bolt, fully threaded, M12x60 mm, stainless steel A2 (304), ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,60,stainless steel A2 (304),each,0.36,50,0
+HB-M12x60-A4,"Hex head bolt, fully threaded, M12x60 mm, stainless steel A4 (316), ISO 4017, coarse pitch 1.75 mm. Marine and chemical-resistant grade.",ISO 4017,M12,1.75,60,stainless steel A4 (316),each,0.576,50,1500
+HB-M12x60-88Z,"Hex head bolt, fully threaded, M12x60 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 1.75 mm.",ISO 4017,M12,1.75,60,"steel grade 8.8, zinc plated",each,0.162,50,0
+HB-M16x50-A2,"Hex head bolt, fully threaded, M16x50 mm, stainless steel A2 (304), ISO 4017, coarse pitch 2.0 mm.",ISO 4017,M16,2.0,50,stainless steel A2 (304),each,0.44,50,120
+HB-M16x50-A4,"Hex head bolt, fully threaded, M16x50 mm, stainless steel A4 (316), ISO 4017, coarse pitch 2.0 mm. Marine and chemical-resistant grade.",ISO 4017,M16,2.0,50,stainless steel A4 (316),each,0.704,50,0
+HB-M16x50-88Z,"Hex head bolt, fully threaded, M16x50 mm, steel grade 8.8, zinc plated, ISO 4017, coarse pitch 2.0 mm.",ISO 4017,M16,2.0,50,"steel grade 8.8, zinc plated",each,0.198,50,0
+SC-M6x20-A2,"Socket head cap screw, M6x20 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.0 mm.",ISO 4762,M6,1.0,20,stainless steel A2 (304),each,0.16,50,0
+SC-M6x20-88Z,"Socket head cap screw, M6x20 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.0 mm.",ISO 4762,M6,1.0,20,"steel grade 8.8, zinc plated",each,0.072,50,6000
+SC-M8x25-A2,"Socket head cap screw, M8x25 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.25 mm.",ISO 4762,M8,1.25,25,stainless steel A2 (304),each,0.227,50,120
+SC-M8x25-88Z,"Socket head cap screw, M8x25 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.25 mm.",ISO 4762,M8,1.25,25,"steel grade 8.8, zinc plated",each,0.102,50,1500
+SC-M10x30-A2,"Socket head cap screw, M10x30 mm, stainless steel A2 (304), ISO 4762, coarse pitch 1.5 mm.",ISO 4762,M10,1.5,30,stainless steel A2 (304),each,0.3,50,3000
+SC-M10x30-88Z,"Socket head cap screw, M10x30 mm, steel grade 8.8, zinc plated, ISO 4762, coarse pitch 1.5 mm.",ISO 4762,M10,1.5,30,"steel grade 8.8, zinc plated",each,0.135,50,6000
+HN-M6-A2,"Hex nut, M6, stainless steel A2 (304), ISO 4032, coarse pitch 1.0 mm.",ISO 4032,M6,1.0,,stainless steel A2 (304),each,0.03,100,120
+HN-M6-88Z,"Hex nut, M6, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.0 mm.",ISO 4032,M6,1.0,,"steel grade 8.8, zinc plated",each,0.014,100,120
+HN-M8-A2,"Hex nut, M8, stainless steel A2 (304), ISO 4032, coarse pitch 1.25 mm.",ISO 4032,M8,1.25,,stainless steel A2 (304),each,0.04,100,0
+HN-M8-88Z,"Hex nut, M8, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.25 mm.",ISO 4032,M8,1.25,,"steel grade 8.8, zinc plated",each,0.018,100,6000
+HN-M10-A2,"Hex nut, M10, stainless steel A2 (304), ISO 4032, coarse pitch 1.5 mm.",ISO 4032,M10,1.5,,stainless steel A2 (304),each,0.05,100,450
+HN-M10-88Z,"Hex nut, M10, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.5 mm.",ISO 4032,M10,1.5,,"steel grade 8.8, zinc plated",each,0.023,100,0
+HN-M12-A2,"Hex nut, M12, stainless steel A2 (304), ISO 4032, coarse pitch 1.75 mm.",ISO 4032,M12,1.75,,stainless steel A2 (304),each,0.06,100,450
+HN-M12-88Z,"Hex nut, M12, steel grade 8.8, zinc plated, ISO 4032, coarse pitch 1.75 mm.",ISO 4032,M12,1.75,,"steel grade 8.8, zinc plated",each,0.027,100,450
+FW-M8-A2,"Flat washer, M8, stainless steel A2 (304), ISO 7089, coarse pitch 1.25 mm.",ISO 7089,M8,1.25,,stainless steel A2 (304),each,0.015,100,0
+FW-M10-A2,"Flat washer, M10, stainless steel A2 (304), ISO 7089, coarse pitch 1.5 mm.",ISO 7089,M10,1.5,,stainless steel A2 (304),each,0.019,100,0

@@ -1,10 +1,10 @@
-From: procurement@vegaauto.example
-Subject: RFQ #VA-2291
+From: einkauf@brennerauto.example
+Subject: Anfrage / RFQ BA-2291
 
 Part no. | Qty | Need by
-SC-M6x20-A2 | 1,000 | 10-Jan-2027
-SC-M8x25-88Z | 750 | 10-Jan-2027
+SC-M6x20-A2 | 1.000 | 10.01.2027
+SC-M8x25-88Z | 750 | 10.01.2027
 
-Prices ex-works please. Payment terms 45 days.
+Prices in EUR please, EXW. Payment terms 60 days net.
 
-- Vega Auto Components, Chennai
+- Brenner Autoteile GmbH, Stuttgart
