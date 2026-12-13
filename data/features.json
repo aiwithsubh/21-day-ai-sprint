@@ -1,0 +1,212 @@
+{
+ "repo": "aiwithsubh/rfq-agent",
+ "note": "Three projects: the migration helper (Days 1–8), the RFQ-to-quote agent (Days 4–22) and one open-source PR (Days 12–18). Issue links work once the repos are created.",
+ "releases": [
+  {
+   "version": "v0.1.0",
+   "title": "RFQ Intake",
+   "due": "2026-12-20",
+   "summary": "RFQ emails in, line items extracted as structured data, quotes drafted by an agent with tools, a human approves before anything is logged."
+  },
+  {
+   "version": "migration-v1",
+   "title": "Migration Helper",
+   "due": "2026-12-21",
+   "summary": "A messy customer export in; a validated, clean file, an error report and a Postgres load out. Separate repo."
+  },
+  {
+   "version": "v0.2.0",
+   "title": "Production Pilot",
+   "due": "2026-12-27",
+   "summary": "Postgres, tests and CI, a live API, an eval report, and guardrails against prompt injection and PII leaks."
+  },
+  {
+   "version": "oss",
+   "title": "Open-source PR",
+   "due": "2026-12-31",
+   "summary": "Reproduce real LiteLLM issues, write the root cause, open a fix with a test, and respond to review."
+  },
+  {
+   "version": "v1.0.0",
+   "title": "Quote Desk",
+   "due": "2027-01-04",
+   "summary": "Semantic and hybrid catalogue search with reranking, a multi-agent flow, an approval console for sales reps and nightly evals in the cloud."
+  }
+ ],
+ "features": [
+  {
+   "id": "M01",
+   "title": "Clean a list of messy customer rows in code",
+   "release": "migration-v1",
+   "day": 1,
+   "issue": null,
+   "repo": "aiwithsubh/migration-helper"
+  },
+  {
+   "id": "M02",
+   "title": "Read a messy CSV, write a clean CSV and an error report",
+   "release": "migration-v1",
+   "day": 2,
+   "issue": null,
+   "repo": "aiwithsubh/migration-helper"
+  },
+  {
+   "id": "M03",
+   "title": "A uv package with a Pydantic target schema, tests and a GitHub repo",
+   "release": "migration-v1",
+   "day": 3,
+   "issue": null,
+   "repo": "aiwithsubh/migration-helper"
+  },
+  {
+   "id": "F01",
+   "title": "RFQ inbox and a Notion 'ERP' for quotes",
+   "release": "v0.1.0",
+   "day": 4,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F02",
+   "title": "Extract RFQ line items as structured data",
+   "release": "v0.1.0",
+   "day": 5,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "M04",
+   "title": "LLM-suggested column mapping with confidence scores",
+   "release": "migration-v1",
+   "day": 5,
+   "issue": null,
+   "repo": "aiwithsubh/migration-helper"
+  },
+  {
+   "id": "F03",
+   "title": "Quote agent with tools and a human approval step",
+   "release": "v0.1.0",
+   "day": 6,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F04",
+   "title": "Catalogue and quotes in Postgres",
+   "release": "v0.2.0",
+   "day": 8,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "M05",
+   "title": "Load into Postgres + migration report (v1.0)",
+   "release": "migration-v1",
+   "day": 8,
+   "issue": null,
+   "repo": "aiwithsubh/migration-helper"
+  },
+  {
+   "id": "F05",
+   "title": "Test suite, logging and CI on every pull request",
+   "release": "v0.2.0",
+   "day": 9,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F06",
+   "title": "RFQ API live on Render",
+   "release": "v0.2.0",
+   "day": 10,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F07",
+   "title": "Eval report: extraction accuracy, reply quality, cost, latency",
+   "release": "v0.2.0",
+   "day": 11,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F08",
+   "title": "Injection tests, guardrails and PII masking",
+   "release": "v0.2.0",
+   "day": 13,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F09",
+   "title": "Semantic catalogue search with citations",
+   "release": "v1.0.0",
+   "day": 15,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "O01",
+   "title": "LiteLLM: reproduce issues, fix one, open the PR",
+   "release": "oss",
+   "day": 15,
+   "issue": null,
+   "repo": "BerriAI/litellm"
+  },
+  {
+   "id": "F10",
+   "title": "Hybrid search + reranker, measured",
+   "release": "v1.0.0",
+   "day": 16,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F11",
+   "title": "Supervisor + intake, matching and reply agents",
+   "release": "v1.0.0",
+   "day": 17,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F14",
+   "title": "Setup guide, runbook and SLOs",
+   "release": "v1.0.0",
+   "day": 19,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F12",
+   "title": "Approval console for the sales team",
+   "release": "v1.0.0",
+   "day": 20,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  },
+  {
+   "id": "F13",
+   "title": "Nightly evals on AWS Lambda",
+   "release": "v1.0.0",
+   "day": 22,
+   "issue": null,
+   "repo": "aiwithsubh/rfq-agent"
+  }
+ ],
+ "later": [
+  {
+   "title": "One-day tailored versions for a specific company",
+   "why": "Swap in that company's data and rules when they show interest; no new projects."
+  },
+  {
+   "title": "Purchase-order intake",
+   "why": "The scope change from the Day 21 roleplay, if a real customer asks."
+  },
+  {
+   "title": "Voice intake",
+   "why": "Phone RFQs through speech-to-text; only if voice-agent companies become targets."
+  }
+ ]
+}

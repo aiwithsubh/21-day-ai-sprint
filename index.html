@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21-Day AI Engineer Sprint (data-driven)</title>
+<meta name="description" content="A public, full-time 21-day sprint from beginner to Forward Deployed / AI Engineer: day-by-day curriculum, the best free resources, three real projects and one open-source PR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="brand">21&#8209;Day&nbsp;Sprint</a>
+    <nav class="toplinks" aria-label="Sections">
+      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">Public build log · Bengaluru · Mon 14 Dec 2026 – Mon 4 Jan 2027 · full time</p>
+    <h1>21 days from beginner to <span class="accent">Forward Deployed / AI Engineer</span></h1>
+    <p class="lede">A full-time sprint on the skills real AI job posts ask for most, learned by building what a company would pay for on day one: an <strong>RFQ-to-quote agent</strong> for an industrial distributor (email in, line items extracted, catalogue matched with hybrid search, quote drafted, a human approves), a <strong>legacy data migration helper</strong>, and <strong>one merged-quality open-source pull request</strong>.</p>
+    <div class="hero-meta">
+      <div><span class="k">Target roles</span><span class="v">Forward Deployed Engineer · AI / Applied AI Engineer · AI Solutions Engineer</span></div>
+      <div><span class="k">Cadence</span><span class="v">16 full days (10:00–02:00) · 3 lighter Sundays with releases, demos and customer roleplays · light days on 25 Dec, 31 Dec and 1 Jan · 1 shipped ticket a day · a Python drill every morning · outreach from Day 10 · v1.0.0 and the case study on launch day, Day 22</span></div>
+      <div><span class="k">Budget</span><span class="v">Free tiers, ₹0 planned (AWS needs a card: a $1 budget alert comes first)</span></div>
+    </div>
+  </section>
+
+  <!-- 2. TARGET ROLES -->
+  <section id="roles" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Evidence first</p>
+      <h2>Which roles, and why</h2>
+      <div class="stats">
+        <div class="stat"><span class="n">10,137</span><span class="l">AI-relevant job posts (2,557 companies) analysed on 2026-12-03, plus a close read of 50 Forward Deployed Engineer posts</span></div>
+        <div class="stat"><span class="n">70%</span><span class="l">of FDE posts ask for customer-facing work: discovery, demos, objections and written follow-ups are practised every Sunday</span></div>
+        <div class="stat"><span class="n">43%</span><span class="l">of FDE posts ask for evals: the agent ships with a golden set, an LLM judge checked against human labels, and nightly runs in the cloud</span></div>
+        <div class="stat"><span class="n">46%</span><span class="l">of FDE posts ask for TypeScript: the approval console is a Next.js app on Day 20</span></div>
+      </div>
+      <div class="role-grid">
+        <article class="role-card"><span class="tag now">Now · best fit</span><h3>Forward Deployed Engineer</h3><p>Customer-facing 70%, APIs 67%, Python 60%, TypeScript 46%, evals 43%. 14% accept 0–3 years, the most of any AI role family.</p></article>
+        <article class="role-card"><span class="tag now">Now · biggest pool</span><h3>AI / Applied AI Engineer</h3><p>LLM APIs 64%, agents 58%, Python 53%, evals 37%. The RFQ agent covers all four.</p></article>
+        <article class="role-card"><span class="tag stretch">Selective</span><h3>AI Solutions Engineer</h3><p>Pre-sales 75%: demos, discovery and objections. A sales background counts here.</p></article>
+        <article class="role-card"><span class="tag later">Later</span><h3>Member of Technical Staff</h3><p>Evals 54%, system design 43%, fine-tuning 32%. Not a realistic first role yet.</p></article>
+      </div>
+      <p class="source">Data and method: <a href="https://aiwithsubh.github.io/ai-career-os/45/#roles" target="_blank" rel="noopener">the market analysis on the 45-day plan</a> (percentages are shares of posts with a description or skill tags)</p>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS + STACK -->
+  <section id="skills" class="wrap section">
+    <p class="eyebrow">What the job posts ask for</p>
+    <h2>Core skillset, in priority order (with how often posts ask for it)</h2>
+    <ol class="skill-list" id="skillList"></ol>
+    <h3 class="sub">Tech stack and what it costs</h3>
+    <div class="table-scroll">
+      <table class="stack">
+        <thead><tr><th>Need</th><th>Tool</th><th>Cost / free-tier note</th></tr></thead>
+        <tbody>
+          <tr><td>Language</td><td>Python 3.12 + uv, pytest, ruff, Pydantic</td><td>Free, open source</td></tr>
+          <tr><td>LLM + embeddings</td><td>Gemini Flash, Gemini embeddings</td><td>Free tier; free-tier data may be used to improve Google's products, so only made-up demo data</td></tr>
+          <tr><td>Fallback LLM</td><td>Groq</td><td>Free plan with rate limits</td></tr>
+          <tr><td>Stand-in ERP</td><td>Notion database via the Notion API</td><td>Free plan</td></tr>
+          <tr><td>Database + vectors</td><td>Postgres + pgvector on Neon</td><td>Free plan</td></tr>
+          <tr><td>API</td><td>FastAPI + Docker on Render</td><td>Free; sleeps after 15 min idle</td></tr>
+          <tr><td>Agents</td><td>Gemini function calling, then LangGraph</td><td>Free, open source</td></tr>
+          <tr><td>Approval console</td><td>TypeScript + Next.js on Vercel</td><td>Free hobby plan</td></tr>
+          <tr><td>Nightly evals</td><td>AWS Lambda + EventBridge Scheduler + S3</td><td>Free tier; needs a card, so a $1 budget alert first</td></tr>
+          <tr><td>CI + this site</td><td>GitHub Actions + GitHub Pages</td><td>Free for public repos</td></tr>
+          <tr><td>Coding agent</td><td>Claude Code</td><td>Reviews diffs and explains errors; I type and commit the code myself, and drills are done without AI</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. CURRICULUM -->
+  <section id="curriculum" class="curriculum">
+    <div class="wrap">
+      <p class="eyebrow">Day by day</p>
+      <h2>The 21-day curriculum</h2>
+      <p class="muted">Every resource was link-checked on <span id="verifiedOn">—</span> and picked as the shortest complete way to learn its topic; resources are numbered in order (R001 → R100) and open in a new tab. <strong>Full days</strong> (Monday to Saturday) run 10:00–02:00: a no-AI Python drill, learning, building the day's ticket, posting at 18:00, shipping at 21:45, then a <strong>depth block</strong> (rebuild the core function without AI, answer the "Explain it" questions out loud, a 15-minute customer-explanation drill), a preview of tomorrow, and a <strong>breadth topic</strong> with 5 interview Q&As so random questions have answers. Each day shows how long its LEARN and BUILD parts take and its own timetable. <strong>Sundays</strong> are lighter (done by 21:00): review, a random-question mock, a release with a demo video, and a <strong>customer roleplay</strong> (discovery call, demo with objections, then an incident and a scope change). <strong>25 Dec, 31 Dec and 1 Jan</strong> are light days of about 2–3 hours. Every build ticket comes from a fictional customer, <strong>Corvane Industrial Supply</strong>, or the engineering lead, and is shipped like a job: plan, branch, pull request, review, merge. <strong>Outreach</strong> starts on Day 10, once there is a live URL to show. The plan has 22 days: Day 22 (Mon 4 Jan) is launch day.</p>
+    </div>
+    <nav class="week-tabs" id="weekTabs" aria-label="Weeks"></nav>
+    <div class="wrap" id="weeks"></div>
+    <div class="wrap schedule-wrap">
+      <details class="schedule">
+        <summary>Daily schedule templates (full day, Sunday, light day). Each day's exact times are inside that day</summary>
+        <div class="sched-grid" id="schedules"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 5. PROJECTS -->
+  <section id="projects" class="wrap section">
+    <p class="eyebrow">Learning by building</p>
+    <h2>Three projects: shipped, shipping now, next</h2>
+    <p class="muted">Only three, each chosen because companies hiring FDEs and AI engineers name the problem in their job posts: getting messy customer data into a system, turning unstructured requests into actions inside existing tools, and contributing to the open-source stack they already use. <span id="roadmapStatus">Loading…</span></p>
+    <div class="roadmap" id="roadmap"></div>
+    <h3 class="sub">Why these three</h3>
+    <div class="table-scroll">
+      <table class="gap">
+        <thead><tr><th>Project</th><th>The real problem</th><th>How (technically)</th><th>Proof it works</th><th>Day-one value to an employer</th></tr></thead>
+        <tbody>
+          <tr><td><b>RFQ-to-quote agent</b> (Days 4–22)</td><td>Distributors' sales desks retype emailed requests for quotes into their ERP by hand</td><td>LLM extraction to a Pydantic schema, tool-calling agent, hybrid search (full-text + pgvector) with a reranker, LangGraph supervisor, human approval, Next.js console, nightly evals on AWS Lambda</td><td>Extraction accuracy on a 30-case golden set, judge agreement (kappa), hit@k and MRR before/after, ≥18/20 attacks blocked, cost per quote, p95 latency</td><td>Can scope, build, evaluate and demo an agent inside a customer's existing tools</td></tr>
+          <tr><td><b>Legacy data migration helper</b> (Days 1–8)</td><td>Onboarding stalls on messy exports from old systems</td><td>CSV cleaning with error reports, Pydantic validation, LLM-suggested column mapping with confidence scores, Postgres load</td><td>Every row is either cleaned or reported with a reason; counts add up; tests pass</td><td>Can unblock a customer's data migration in week one</td></tr>
+          <tr><td><b>Open-source PR</b> to LiteLLM (Days 12–18)</td><td>Real bugs in a widely used LLM gateway</td><td>Reproduce the issue, find the root cause, fix it with a test, respond to review</td><td>A pull request on a public repository</td><td>Can read a large unfamiliar codebase and work with maintainers</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 6. PROOF OF WORK -->
+  <section id="proof" class="proof">
+    <div class="wrap">
+      <p class="eyebrow light">Proof of work</p>
+      <h2>Final demo and links</h2>
+      <div class="proof-grid">
+        <div class="proof-card pending"><span class="pk">Migration helper</span><span class="pv">Repo goes public on Day 3 (Wed 16 Dec); v1.0 on Day 8</span></div>
+        <div class="proof-card pending"><span class="pk">RFQ agent API</span><span class="pv">Goes live on Day 10 (Wed 23 Dec)</span></div>
+        <div class="proof-card pending"><span class="pk">Approval console</span><span class="pv">Ships on Day 20 (Sat 2 Jan)</span></div>
+        <div class="proof-card pending"><span class="pk">Open-source PR</span><span class="pv">Opened on Day 15 (Mon 28 Dec)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PROGRESS TRACKER -->
+  <section id="progress" class="wrap section">
+    <p class="eyebrow">Accountability</p>
+    <h2>Progress tracker</h2>
+    <div class="progress-bar" aria-hidden="true"><div id="progressFill"></div></div>
+    <p class="muted"><span id="progressText">0 / 22 days complete</span>. Saved in this browser only.</p>
+    <div class="tracker" id="tracker"></div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap">21-Day AI Engineer Sprint · built in public · content © the author · resources link to their original creators</div></footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
