@@ -144,17 +144,17 @@
   "id": "R009"
  },
  {
-  "url": "https://www.youtube.com/watch?v=G_V0BFfLVxM",
-  "title": "pytest Tutorial for Beginners: Your First Automated Test in 5 Minutes",
-  "channel": "Easy AI & Python",
+  "url": "https://www.youtube.com/watch?v=EgpLj86ZHFQ",
+  "title": "Please Learn How To Write Tests in Python… • Pytest Tutorial",
+  "channel": "Tech With Tim",
   "type": "video",
-  "duration": "5 min",
-  "plan_minutes": 5,
-  "why": "Short, practical pytest intro: tests are required (CI) and interviewers ask about them.",
-  "after_this_you_can": "Write and run pytest tests, read a failing test.",
+  "duration": "33 min",
+  "plan_minutes": 33,
+  "why": "One video for everything you'll use pytest for in the projects: assertions, fixtures (setup and teardown), parametrized tests, mocks, and testing an API. Its chapters: first test 1:45, fixtures 12:47, parametrize 18:20, mocks 21:02, testing an API 30:24.",
+  "after_this_you_can": "Write pytest tests with fixtures, run one test many times with @pytest.mark.parametrize, and replace a slow or paid dependency (like an LLM call) with a mock.",
   "day": 3,
   "order": 2,
-  "source_id": "R008",
+  "source_id": "N06",
   "http_status": 200,
   "verified_on": "2026-12-14",
   "id": "R010"
@@ -176,22 +176,6 @@
   "id": "R011"
  },
  {
-  "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
-  "title": "Git and GitHub for Beginners - Crash Course",
-  "channel": "freeCodeCamp.org",
-  "type": "video",
-  "duration": "1h 8m",
-  "plan_minutes": 68,
-  "why": "freeCodeCamp's Git + GitHub crash course: you'll commit every day of this plan.",
-  "after_this_you_can": "Create a repo, commit, push, branch and open a pull request.",
-  "day": 3,
-  "order": 4,
-  "source_id": "R006",
-  "http_status": 200,
-  "verified_on": "2026-12-14",
-  "id": "R012"
- },
- {
   "url": "https://www.youtube.com/watch?v=yj-wSRJwrrc",
   "title": "Pydantic is all you need: Jason Liu",
   "channel": "AI Engineer",
@@ -201,11 +185,11 @@
   "why": "Jason Liu's talk on why structured outputs with Pydantic matter for LLM apps. Watch first, then read the Pydantic and Gemini pages for the details.",
   "after_this_you_can": "Explain why you validate LLM output with a Pydantic model.",
   "day": 3,
-  "order": 5,
+  "order": 4,
   "source_id": "R039",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R013"
+  "id": "R012"
  },
  {
   "url": "https://docs.pydantic.dev/latest/concepts/models/",
@@ -217,11 +201,11 @@
   "why": "Pydantic's Models page: fields, validation and ValidationError, the heart of generate_json() and FastAPI request bodies.",
   "after_this_you_can": "Define a Pydantic model, validate data with it and handle a ValidationError.",
   "day": 3,
-  "order": 6,
+  "order": 5,
   "source_id": "R040",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R014"
+  "id": "R013"
  },
  {
   "url": "https://www.youtube.com/watch?v=tb8gHvYlCFs",
@@ -237,7 +221,7 @@
   "source_id": "R066",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R015"
+  "id": "R014"
  },
  {
   "url": "https://www.youtube.com/watch?v=9N6a-VLBa2I",
@@ -253,7 +237,7 @@
   "source_id": "R035",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R016"
+  "id": "R015"
  },
  {
   "url": "https://github.com/theskumar/python-dotenv",
@@ -269,7 +253,7 @@
   "source_id": "R022",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R017"
+  "id": "R016"
  },
  {
   "url": "https://developers.notion.com/guides/notion-api/quick-start",
@@ -285,7 +269,7 @@
   "source_id": "R067",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R018"
+  "id": "R017"
  },
  {
   "url": "https://developers.notion.com/reference/intro",
@@ -301,7 +285,7 @@
   "source_id": "R068",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R019"
+  "id": "R018"
  },
  {
   "url": "https://developers.notion.com/guides/data-apis/working-with-page-content",
@@ -317,7 +301,7 @@
   "source_id": "R069",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R020"
+  "id": "R019"
  },
  {
   "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
@@ -333,7 +317,7 @@
   "source_id": "R041",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R021"
+  "id": "R020"
  },
  {
   "url": "https://ai.google.dev/gemini-api/docs/quickstart",
@@ -349,7 +333,39 @@
   "source_id": "R029",
   "http_status": 200,
   "verified_on": "2026-12-14",
+  "id": "R021"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=ysPbXH0LpIE",
+  "title": "Prompting 101 | Code w/ Claude",
+  "channel": "Anthropic",
+  "type": "video",
+  "duration": "25 min",
+  "plan_minutes": 25,
+  "why": "Anthropic's Applied AI team builds a real customer prompt from scratch: task context, tone, background data, examples, step-by-step instructions and output format. The same method works for the Gemini calls in your projects.",
+  "after_this_you_can": "Structure a production prompt in the order Anthropic's team uses, and improve it step by step against real outputs.",
+  "day": 5,
+  "order": 2,
+  "source_id": "N07",
+  "http_status": 200,
+  "verified_on": "2026-12-14",
   "id": "R022"
+ },
+ {
+  "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "title": "GitHub - anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial · GitHub",
+  "channel": "github.com",
+  "type": "course",
+  "duration": "chapters 1–4: ~1h 30m (UNVERIFIED estimate; the course states no length)",
+  "plan_minutes": 90,
+  "why": "Anthropic's official interactive prompt-engineering tutorial: do chapters 1–4 right after the Prompting 101 talk (roles, clear instructions, XML-style structure, examples). It's written for Claude; the habits transfer to Gemini, so read the lessons and try the exercises on Gemini in AI Studio if you have no Claude API credit.",
+  "after_this_you_can": "Use roles, XML-style structure, examples and step-by-step instructions to make outputs reliable.",
+  "day": 5,
+  "order": 3,
+  "source_id": "R036",
+  "http_status": 200,
+  "verified_on": "2026-12-14",
+  "id": "R023"
  },
  {
   "url": "https://ai.google.dev/gemini-api/docs/structured-output",
@@ -361,11 +377,11 @@
   "why": "Make Gemini return line items that match a Pydantic model, instead of free text you have to parse.",
   "after_this_you_can": "Force the model to return valid JSON that matches a schema.",
   "day": 5,
-  "order": 2,
+  "order": 4,
   "source_id": "R037",
   "http_status": 200,
   "verified_on": "2026-12-14",
-  "id": "R023"
+  "id": "R024"
  },
  {
   "url": "https://console.groq.com/docs/quickstart",
@@ -377,24 +393,8 @@
   "why": "Groq quickstart: the free fallback model the agent switches to when Gemini fails.",
   "after_this_you_can": "Get a free Groq key and make a chat completion call from Python.",
   "day": 5,
-  "order": 3,
+  "order": 5,
   "source_id": "R038",
-  "http_status": 200,
-  "verified_on": "2026-12-14",
-  "id": "R024"
- },
- {
-  "url": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng",
-  "title": "ChatGPT Prompt Engineering for Developers - DeepLearning.AI",
-  "channel": "deeplearning.ai",
-  "type": "course",
-  "duration": "self-paced course, 1h 40m",
-  "plan_minutes": 100,
-  "why": "DeepLearning.AI x OpenAI short course: the standard hands-on intro to prompting in code (concepts transfer to Gemini).",
-  "after_this_you_can": "Write clear system prompts, few-shot examples and output-format instructions.",
-  "day": 5,
-  "order": 4,
-  "source_id": "R030",
   "http_status": 200,
   "verified_on": "2026-12-14",
   "id": "R025"

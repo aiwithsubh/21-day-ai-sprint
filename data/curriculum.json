@@ -402,12 +402,12 @@
    "goal": "Python 3: modules, tests, Git, Pydantic · the helper becomes a tested package on GitHub",
    "topics": [
     "Libraries, modules, sys.argv",
-    "pytest",
+    "pytest: fixtures, parametrize, mocks",
     "uv project layout",
-    "Git and GitHub",
+    "Git workflow (already learned: practise it)",
     "Pydantic models"
    ],
-   "build": "MIGRATION HELPER v0.3: turn the script into a uv package (`uv init --package migration-helper`), define the target schema as a Pydantic model (Customer: name, email, phone, city), validate every cleaned row against it, take the input path from sys.argv, and write 5 pytest tests. Create the GitHub repo, push on a branch and open your first pull request. Done when: `uv run pytest` passes and the README shows one command plus a before/after example.",
+   "build": "MIGRATION HELPER v0.3: turn the script into a uv package (`uv init --package migration-helper`), define the target schema as a Pydantic model (Customer: name, email, phone, city), validate every cleaned row against it, take the input path from sys.argv, and write 5 pytest tests (use one fixture for the sample rows and @pytest.mark.parametrize for the phone formats). Create the GitHub repo, push on a branch and open your first pull request. Done when: `uv run pytest` passes and the README shows one command plus a before/after example.",
    "deliverable": "Public migration-helper repo with README, Pydantic schema and 5 passing tests; learning-log/day-03.md",
    "job_hunt": "Repo is public. Explain why you validate against a schema.",
    "breadth": "Choosing a model: price, speed, quality, open vs closed",
@@ -436,11 +436,11 @@
     "Work the ticket like a job: one-paragraph plan, a branch, a PR that says what changed and how you tested it, a Claude Code review of the diff, then merge"
    ],
    "times": {
-    "learn_minutes": 225,
-    "build_minutes": 255,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 45m",
-    "learn_exact_label": "3h 31m",
-    "build_label": "BUILD - 4h 15m",
+    "learn_minutes": 180,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h",
+    "learn_exact_label": "2h 51m",
+    "build_label": "BUILD - 5h",
     "total_label": "13h 45m"
    },
    "schedule": [
@@ -461,11 +461,11 @@
      "Lunch + walk (away from the screen)"
     ],
     [
-     "14:00-15:15",
-     "LEARN (1h 15m): finish today's resources"
+     "14:00-14:30",
+     "LEARN (30 min): finish today's resources"
     ],
     [
-     "15:15-17:30",
+     "14:30-17:30",
      "BUILD"
     ],
     [
@@ -626,7 +626,7 @@
    "goal": "LLM APIs: prompts, structured output, fallback, cost",
    "topics": [
     "Gemini API",
-    "Prompt engineering",
+    "Prompt engineering (Anthropic's method)",
     "Structured output with Pydantic",
     "Groq fallback",
     "Token cost per call"
@@ -661,11 +661,11 @@
     "Work the ticket like a job: one-paragraph plan, a branch, a PR that says what changed and how you tested it, a Claude Code review of the diff, then merge"
    ],
    "times": {
-    "learn_minutes": 180,
-    "build_minutes": 300,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h",
-    "learn_exact_label": "2h 53m",
-    "build_label": "BUILD - 5h",
+    "learn_minutes": 195,
+    "build_minutes": 285,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
+    "learn_exact_label": "3h 8m",
+    "build_label": "BUILD - 4h 45m",
     "total_label": "13h 45m"
    },
    "schedule": [
@@ -686,11 +686,11 @@
      "Lunch + walk (away from the screen)"
     ],
     [
-     "14:00-14:30",
-     "LEARN (30 min): finish today's resources"
+     "14:00-14:45",
+     "LEARN (45 min): finish today's resources"
     ],
     [
-     "14:30-17:30",
+     "14:45-17:30",
      "BUILD"
     ],
     [
